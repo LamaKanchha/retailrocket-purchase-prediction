@@ -1,0 +1,66 @@
+{
+    "dataset_name": "RetailRocket Recommender System Dataset",
+    "data_provider": "Retail Rocket",
+    "distribution_platform": "Kaggle",
+    "source_url": "https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset",
+    "source_metadata": {
+        "license": null,
+        "publication_date": null,
+        "version": null,
+        "verification_status": "Partially verified"
+    },
+    "raw_file": {
+        "filename": "events.csv",
+        "relative_path": "data/events.csv",
+        "file_size_bytes": 94237913,
+        "sha256": "3745aa83238b1e6d44d8fda209807899f420084398f94ddf745f3cbcfecbf9e7"
+    },
+    "dataset_dimensions": {
+        "rows": 2756101,
+        "columns": 5,
+        "unique_visitors": 1407580,
+        "unique_products": 235061
+    },
+    "schema": {
+        "timestamp": "int64",
+        "visitorid": "int64",
+        "event": "str",
+        "itemid": "int64",
+        "transactionid": "float64"
+    },
+    "event_distribution": {
+        "view": 2664312,
+        "addtocart": 69332,
+        "transaction": 22457
+    },
+    "observation_period": {
+        "start": "2015-05-03T03:00:04.384000+00:00",
+        "end": "2015-09-18T02:59:47.788000+00:00",
+        "timezone": "UTC",
+        "original_timestamp_unit": "milliseconds"
+    },
+    "missing_values": {
+        "timestamp": 0,
+        "visitorid": 0,
+        "event": 0,
+        "itemid": 0,
+        "transactionid": 2733644
+    },
+    "duplicate_records": {
+        "total": 460,
+        "by_event_type": {
+            "addtocart": 366,
+            "view": 94
+        },
+        "treatment": "Retained and represented through simultaneous event grouping and counts"
+    },
+    "transaction_consistency": {
+        "transactions_missing_id": 0,
+        "non_transactions_with_id": 0
+    },
+    "verification": {
+        "published_statistics_match": true,
+        "original_release_checksum_verified": false,
+        "verified_at_utc": "2026-12-12T05:45:32.677741+00:00"
+    }
+}

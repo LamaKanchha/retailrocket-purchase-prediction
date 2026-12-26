@@ -1,0 +1,63 @@
+{
+    "prediction_horizon_minutes": 30,
+    "prediction_unit": "visitor-product pair",
+    "target": "transaction within next 30 minutes",
+    "model": "LogisticRegression",
+    "model_parameters": {
+        "C": 1.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null,
+        "max_iter": 1000,
+        "random_state": 42
+    },
+    "random_seed": 42,
+    "features": {
+        "D": [
+            "total_views",
+            "total_carts",
+            "history_length",
+            "lag_4",
+            "lag_3",
+            "lag_2",
+            "lag_1",
+            "event_code"
+        ],
+        "D + Gap": [
+            "total_views",
+            "total_carts",
+            "history_length",
+            "lag_4",
+            "lag_3",
+            "lag_2",
+            "lag_1",
+            "event_code",
+            "gap_seconds"
+        ],
+        "D + Transition": [
+            "total_views",
+            "total_carts",
+            "history_length",
+            "lag_4",
+            "lag_3",
+            "lag_2",
+            "lag_1",
+            "event_code",
+            "transition"
+        ],
+        "D + Transition + Gap": [
+            "total_views",
+            "total_carts",
+            "history_length",
+            "lag_4",
+            "lag_3",
+            "lag_2",
+            "lag_1",
+            "event_code",
+            "transition",
+            "gap_seconds"
+        ]
+    },
+    "train_cutoff": "2015-08-07 17:02:47.573499999",
+    "validation_cutoff": "2015-08-28 09:46:13.971250"
+}
