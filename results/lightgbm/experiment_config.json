@@ -1,0 +1,73 @@
+{
+    "lightgbm_version": "4.7.0",
+    "hyperparameters": {
+        "objective": "binary",
+        "n_estimators": 300,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "n_jobs": 8,
+        "random_state": 42,
+        "class_weight": null,
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+    },
+    "feature_configurations": {
+        "LGBM-D": {
+            "numeric": [
+                "total_views",
+                "total_carts",
+                "history_length"
+            ],
+            "categorical": [
+                "lag_4",
+                "lag_3",
+                "lag_2",
+                "lag_1",
+                "event_code"
+            ]
+        },
+        "LGBM-U": {
+            "numeric": [
+                "total_views",
+                "total_carts",
+                "history_length"
+            ],
+            "categorical": [
+                "lag_4",
+                "lag_3",
+                "lag_2",
+                "lag_1",
+                "event_code",
+                "unordered_pair"
+            ]
+        },
+        "LGBM-T": {
+            "numeric": [
+                "total_views",
+                "total_carts",
+                "history_length"
+            ],
+            "categorical": [
+                "lag_4",
+                "lag_3",
+                "lag_2",
+                "lag_1",
+                "event_code",
+                "transition"
+            ]
+        }
+    },
+    "training_times_seconds": {
+        "LGBM-D": 5.554804700001114,
+        "LGBM-U": 5.974110800001654,
+        "LGBM-T": 5.802739100003237
+    },
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 42,
+    "bootstrap_unit": "visitor",
+    "confidence_interval": "95% percentile",
+    "restricted_history_length": 3
+}
