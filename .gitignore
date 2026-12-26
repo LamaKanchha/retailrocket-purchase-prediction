@@ -1,0 +1,10 @@
+data/
+events.csv
+runs/
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env*
+.DS_Store
